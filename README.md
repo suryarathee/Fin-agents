@@ -15,23 +15,6 @@ The AI task manager is maintained in the separate [Deploy-agents](https://github
 - Asynchronous chat with the financial agent task manager
 - Responsive React interface
 
-## Architecture
-
-```text
-Browser
-  |
-  | HTTP
-  v
-React / Vite frontend
-  |
-  | REST API
-  v
-Django REST backend
-  |
-  +--> Yahoo Finance / yfinance
-  |
-  `--> External Deploy-agents task manager
-```
 
 The Django backend exposes the API under `/api/`. For chat requests, it forwards tasks to the external task manager configured in `server/api/views.py`.
 
