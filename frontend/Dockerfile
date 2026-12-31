@@ -13,8 +13,8 @@ RUN npm install
 # Copy the rest of the application code
 COPY . .
 
-# Expose port 3000 (standard for React/Vite)
-EXPOSE 3000
+# Expose the Vite development port
+EXPOSE 5173
 
 # Start the development server
 CMD ["npm", "run", "dev"]
